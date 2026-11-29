@@ -1,6 +1,6 @@
 # Easel for macOS
 
-[Easel](https://easel.eodin.app) is a macOS workspace for running and supervising AI coding agents side by side.
+[Easel](https://easel.eodin.app) is the IDE for working with many agents: run Claude Code and Codex side by side, let sessions talk to each other, and see what needs you, all in one macOS window.
 
 This repository holds signed, notarized Easel downloads only. It contains no source code.
 
